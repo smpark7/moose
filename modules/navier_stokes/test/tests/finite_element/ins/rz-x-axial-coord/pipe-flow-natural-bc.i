@@ -88,6 +88,16 @@ u_inlet=1
     set_x_comp = false
     function_y = 0
   []
+  [outlet-supg]
+    type = INSADMomentumSUPGBC
+    variable = velocity
+    boundary = 'right'
+  []
+  [outlet_pspg]
+    type = INSADMassPSPGBC
+    variable = p
+    boundary = 'right'
+  []
 []
 
 [Materials]

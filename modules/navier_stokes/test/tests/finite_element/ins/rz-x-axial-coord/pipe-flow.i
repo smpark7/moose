@@ -95,6 +95,16 @@ u_inlet=1
     value = 0
     variable = p
   []
+#  [outlet_supg]
+#    type = INSADMomentumSUPGBC
+#    variable = velocity
+#    boundary = 'right'
+#  []
+#  [outlet_pspg]
+#    type = INSADMassPSPGBC
+#    variable = p
+#    boundary = 'right'
+#  []
 []
 
 [Materials]
